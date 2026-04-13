@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contactos</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/form.js" defer></script>
+</head>
+<body>
+    <form id="contactForm" novalidate>
+        <h1>Nuevo Contacto</h1>
+        <div>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Juan García" required> 
+        </div>
+        <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="juangarcia@gmail.com" required> 
+        </div>
+        <div>
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="123 456 789">
+        </div>
+        <button type="submit">Guardar Contacto</button>
+    </form>
+    <a href="/list">Ver listado de contactos</a>
+</body>
+</html>
